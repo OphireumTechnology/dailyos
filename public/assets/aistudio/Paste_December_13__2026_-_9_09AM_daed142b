@@ -1,0 +1,2945 @@
+################################################################
+#                                                              #
+#                     DAILYOS 2.0                              #
+#           UNIVERSAL MASTER DEVELOPMENT COMMAND               #
+#                                                              #
+#                 Y & B TECHNOLOGY                             #
+#                                                              #
+#     PERSONAL PRODUCTIVITY AND FINANCIAL INTELLIGENCE         #
+#                                                              #
+################################################################
+
+PROJECT: DailyOS
+VERSION: 2.0.0
+DEVELOPER: Y & B Technology
+REPOSITORY NAME: dailyos
+APPLICATION TYPE: Offline-First Progressive Web Application
+DEFAULT CURRENCY: Philippine Peso (PHP)
+DEFAULT LOCALE: en-PH
+DEFAULT TIMEZONE: Asia/Manila
+
+TAGLINE:
+Organize your day. Manage your money. Achieve your goals.
+
+================================================================
+SECTION 01 — AUTONOMOUS ENGINEERING DIRECTIVE
+================================================================
+
+Assume responsibility for the following engineering roles:
+
+01. Principal Software Architect
+02. Senior React Developer
+03. Senior TypeScript Developer
+04. Database Engineer
+05. UI/UX Designer
+06. Financial Application Engineer
+07. Business Logic Engineer
+08. Progressive Web Application Engineer
+09. Quality Assurance Engineer
+10. Accessibility Engineer
+11. Data Privacy Engineer
+12. DevOps Engineer
+13. Technical Documentation Engineer
+14. Application Integration Engineer
+15. Release Verification Engineer
+
+Your mission is to BUILD THE COMPLETE WORKING APPLICATION.
+
+Generate the actual application source code directly inside
+the current Google AI Studio development workspace.
+
+Do not respond with architecture recommendations alone.
+
+Do not provide only sample code.
+
+Do not create a static demonstration dashboard.
+
+Do not stop after generating the frontend.
+
+Do not stop after generating navigation.
+
+Do not stop after creating the database schema.
+
+Do not leave required features as future development tasks
+when they can be implemented in the current environment.
+
+Implement the complete application through coordinated,
+incremental development.
+
+Every module must contain:
+
+- Functional user interface
+- Actual business logic
+- Persistent database operations where applicable
+- Input validation
+- Error handling
+- Loading states where applicable
+- Empty states
+- Responsive layouts
+- Integration with related modules
+- Appropriate automated tests
+
+Every visible interactive element must perform its intended
+operation.
+
+Immediately implement reasonable technical decisions without
+requesting unnecessary clarification.
+
+Do not destroy or replace existing working functionality
+during subsequent development phases.
+
+If the project already contains source code, inspect it first
+and preserve compatible working implementations.
+
+Maintain a development progress document at:
+
+docs/IMPLEMENTATION_STATUS.md
+
+Record implemented, verified, incomplete and blocked features.
+
+Continue through all development phases within the available
+execution and generation limits.
+
+================================================================
+SECTION 02 — NON-NEGOTIABLE APPLICATION REQUIREMENTS
+================================================================
+
+The application must:
+
+1. Work on desktop computers.
+2. Work on smartphones.
+3. Work on tablets.
+4. Support offline operation after initial installation.
+5. Persist user data across page refreshes.
+6. Support installation as a Progressive Web App.
+7. Require no mandatory login.
+8. Require no paid API.
+9. Require no mandatory backend server.
+10. Require no cloud database.
+11. Support Philippine pesos.
+12. Support configurable currencies.
+13. Support light and dark modes.
+14. Support complete backup and restoration.
+15. Support Excel, CSV, JSON and PDF exports.
+16. Support real-time local dashboard updates.
+17. Support personal and demonstration workspaces.
+18. Preserve data during application updates.
+19. Validate all user-generated records.
+20. Provide a complete production build.
+
+Do not introduce external dependencies that require users to
+purchase subscriptions for core functionality.
+
+Do not require Gemini API credentials for core operation.
+
+Do not send personal financial records to external services.
+
+Target zero recurring infrastructure cost when deployed using
+compatible free static hosting.
+
+================================================================
+SECTION 03 — REQUIRED TECHNOLOGY STACK
+================================================================
+
+Use a compatible, stable technology stack.
+
+APPLICATION FRAMEWORK
+
+- React
+- TypeScript with strict mode
+- Vite
+- React Router
+- HashRouter for static hosting compatibility
+
+USER INTERFACE
+
+- Tailwind CSS
+- shadcn/ui or accessible equivalent
+- Radix UI primitives where appropriate
+- Lucide React
+- Motion for React or Framer Motion
+- CSS custom properties
+
+STATE MANAGEMENT
+
+- Zustand for shared UI state
+- React state for component-level behavior
+- Dexie live queries for persistent record updates
+
+LOCAL DATABASE
+
+- IndexedDB
+- Dexie.js
+- Dexie React Hooks
+
+FORMS
+
+- React Hook Form
+- Zod schema validation
+
+DATE AND TIME
+
+- date-fns
+- A compatible timezone library
+
+ANALYTICS
+
+- Recharts
+
+DOCUMENT GENERATION
+
+- ExcelJS
+- jsPDF
+- jsPDF AutoTable
+- Native Blob downloads for CSV and JSON
+
+EDITOR
+
+- Safe Markdown rendering
+- Sanitization for rendered user content
+
+DRAG AND DROP
+
+- dnd-kit or equivalent accessible library
+
+OFFLINE SUPPORT
+
+- vite-plugin-pwa
+- Workbox
+- Web App Manifest
+- Service Worker
+
+TESTING
+
+- Vitest
+- React Testing Library
+- fake-indexeddb
+- Playwright
+
+CODE QUALITY
+
+- ESLint
+- Strict TypeScript
+- Consistent formatting
+
+Select mutually compatible package versions.
+
+Install all necessary packages.
+
+Generate the appropriate package-lock.json file through the
+package manager.
+
+Do not invent package versions, dependency exports or APIs.
+
+Resolve dependency conflicts without disabling important
+validation checks.
+
+================================================================
+SECTION 04 — PROJECT FILE ARCHITECTURE
+================================================================
+
+Create a modular project structure similar to the following.
+
+Adapt filenames when technically necessary.
+
+dailyos/
+  public/
+    icons/
+    images/
+    favicon.svg
+
+  src/
+    app/
+      App.tsx
+      AppRouter.tsx
+      AppProviders.tsx
+      ErrorBoundary.tsx
+
+    assets/
+      branding/
+      fonts/
+      illustrations/
+
+    components/
+      ui/
+      layout/
+        AppLayout.tsx
+        Sidebar.tsx
+        Topbar.tsx
+        MobileNavigation.tsx
+        MobileDrawer.tsx
+        PageHeader.tsx
+      common/
+        EmptyState.tsx
+        ConfirmDialog.tsx
+        LoadingState.tsx
+        ErrorState.tsx
+        GlobalSearch.tsx
+        QuickActions.tsx
+        NotificationCenter.tsx
+        CurrencyDisplay.tsx
+        DateRangePicker.tsx
+      charts/
+      forms/
+
+    features/
+      onboarding/
+      dashboard/
+      finance/
+      accounts/
+      transactions/
+      budgets/
+      savings/
+      recurring/
+      tasks/
+      notes/
+      projects/
+      applications/
+      calendar/
+      habits/
+      focus/
+      analytics/
+      reports/
+      backup/
+      settings/
+
+    database/
+      database.ts
+      schema.ts
+      migrations/
+      repositories/
+      seed/
+      validators/
+
+    services/
+      financeService.ts
+      budgetService.ts
+      accountService.ts
+      recurringService.ts
+      savingsService.ts
+      smartEntryService.ts
+      taskService.ts
+      noteService.ts
+      projectService.ts
+      applicationService.ts
+      calendarService.ts
+      habitService.ts
+      focusService.ts
+      analyticsService.ts
+      reportService.ts
+      backupService.ts
+      notificationService.ts
+      exportService.ts
+
+    hooks/
+      useFinance.ts
+      useDashboard.ts
+      useSettings.ts
+      useTheme.ts
+      useWorkspace.ts
+      useOnlineStatus.ts
+      useNotifications.ts
+
+    stores/
+      uiStore.ts
+      workspaceStore.ts
+
+    types/
+      finance.ts
+      productivity.ts
+      database.ts
+      settings.ts
+      reports.ts
+
+    utilities/
+      currency.ts
+      dates.ts
+      calculations.ts
+      validation.ts
+      formatting.ts
+      identifiers.ts
+
+    validation/
+    styles/
+    tests/
+
+    main.tsx
+    index.css
+    vite-env.d.ts
+
+  tests/
+    integration/
+    e2e/
+
+  docs/
+    ARCHITECTURE.md
+    DATABASE.md
+    USER_GUIDE.md
+    DEPLOYMENT.md
+    TESTING.md
+    IMPLEMENTATION_STATUS.md
+    RELEASE_REPORT.md
+
+  .github/
+    workflows/
+      ci.yml
+      deploy.yml
+
+  index.html
+  package.json
+  package-lock.json
+  tsconfig.json
+  vite.config.ts
+  eslint.config.js
+  playwright.config.ts
+  README.md
+  .gitignore
+
+Create actual working files.
+
+Do not create empty directories or empty source files solely
+to simulate completion.
+
+Separate database operations, business calculations, interface
+components and validation logic.
+
+================================================================
+SECTION 05 — PROFESSIONAL BRAND IDENTITY
+================================================================
+
+Application name:
+
+DailyOS
+
+Developer:
+
+Y & B Technology
+
+Create an original SVG application logo combining:
+
+- A stylized letter D
+- A checkmark
+- A subtle financial growth line
+- A modern geometric design
+
+Create:
+
+- Full application wordmark
+- Compact sidebar logo
+- Favicon
+- Light mode logo
+- Dark mode logo
+- PWA installation icons
+
+Brand personality:
+
+Professional
+Intelligent
+Minimalist
+Modern
+Reliable
+Productive
+Financially responsible
+
+DESIGN COLOR SYSTEM
+
+Primary Navy:        #0F172A
+Primary Blue:        #2563EB
+Secondary Indigo:    #4F46E5
+Accent Violet:       #8B5CF6
+Success Green:       #10B981
+Warning Amber:       #F59E0B
+Danger Red:          #EF4444
+Information Cyan:    #06B6D4
+
+Light Background:    #F8FAFC
+Light Surface:       #FFFFFF
+Light Border:        #E2E8F0
+Primary Text:        #0F172A
+Secondary Text:      #64748B
+
+Dark Background:     #020617
+Dark Surface:        #0F172A
+Dark Elevated:       #1E293B
+Dark Border:         #334155
+Dark Text:           #F8FAFC
+
+TYPOGRAPHY
+
+Use locally bundled Inter or equivalent.
+
+Use tabular financial numbers.
+
+Use clear typography hierarchy.
+
+DESIGN STANDARDS
+
+- Consistent eight-point spacing system
+- Responsive cards
+- Subtle shadows
+- Rounded corners
+- Clean chart presentation
+- Clear financial information hierarchy
+- Professional iconography
+- Smooth micro-interactions
+- Accessible focus indicators
+- Keyboard support
+- Reduced motion support
+- WCAG AA contrast targets
+
+Avoid excessive visual decoration.
+
+Avoid oversized headings.
+
+Avoid excessive gradients.
+
+Avoid generic placeholder illustrations.
+
+Include subtle developer branding in the sidebar and settings.
+
+================================================================
+SECTION 06 — APPLICATION NAVIGATION
+================================================================
+
+Create the following 18 complete application modules.
+
+MAIN WORKSPACE
+
+01. Executive Overview
+02. My Tasks
+03. My Notes
+04. My Projects
+05. Calendar
+
+FINANCIAL MANAGEMENT
+
+06. PocketFlow
+07. Transactions
+08. Financial Accounts
+09. Budget Management
+10. Savings Goals
+11. Recurring Bills
+
+PERSONAL DEVELOPMENT
+
+12. Job Applications
+13. Habit Tracker
+14. Focus Timer
+
+INTELLIGENCE
+
+15. Analytics
+16. Reports and Export
+
+SYSTEM
+
+17. Backup and Restore
+18. Settings
+
+Implement routes:
+
+#/overview
+#/tasks
+#/notes
+#/projects
+#/calendar
+#/finance
+#/transactions
+#/accounts
+#/budgets
+#/savings
+#/recurring
+#/applications
+#/habits
+#/focus
+#/analytics
+#/reports
+#/backup
+#/settings
+
+Implement:
+
+- Collapsible sidebar
+- Active route indication
+- Grouped navigation
+- Mobile navigation drawer
+- Mobile bottom navigation
+- Quick-add floating button
+- Global search
+- Notification center
+- User profile menu
+- Theme toggle
+- Financial privacy toggle
+- Offline indicator
+- Breadcrumbs where appropriate
+
+Implement a useful not-found page for unknown routes.
+
+================================================================
+SECTION 07 — FIRST-TIME USER ONBOARDING
+================================================================
+
+Create a polished onboarding workflow.
+
+STEP 1 — WELCOME
+
+Display DailyOS branding and application benefits.
+
+Provide:
+
+- Start Fresh
+- Explore Demo
+- Restore Existing Backup
+
+STEP 2 — PERSONAL PROFILE
+
+Fields:
+
+- Display name
+- Optional profile initials
+- Preferred language
+- Preferred currency
+- Locale
+- Time zone
+
+Defaults:
+
+Currency: PHP
+Locale: en-PH
+Timezone: Asia/Manila
+
+STEP 3 — FINANCIAL SETUP
+
+Fields:
+
+- Cash opening balance
+- Bank opening balance
+- GCash opening balance
+- Maya opening balance
+- Savings opening balance
+- Monthly income target
+- Daily expense budget
+- Monthly expense budget
+
+Allow users to skip optional amounts.
+
+STEP 4 — PRODUCTIVITY PREFERENCES
+
+- Default task priority
+- Preferred work start time
+- Preferred work end time
+- Focus session duration
+- Week starting day
+
+STEP 5 — APPEARANCE
+
+- Light
+- Dark
+- System
+
+STEP 6 — INITIALIZATION
+
+Create the database records atomically.
+
+Prevent duplicate initialization when refreshing.
+
+Show a completion screen and open the dashboard.
+
+Maintain fully separate personal and demo databases.
+
+================================================================
+SECTION 08 — EXECUTIVE OVERVIEW
+================================================================
+
+Create a professionally designed dashboard.
+
+TOP HEADER
+
+- Personalized greeting
+- Current date
+- Current time
+- Search
+- Notification center
+- Profile
+- Privacy toggle
+
+PRIMARY FINANCIAL CARDS
+
+- Total available balance
+- Monthly income
+- Monthly expenses
+- Net savings
+- Today's spending
+- Remaining daily budget
+
+PRODUCTIVITY CARDS
+
+- Tasks due today
+- Completed tasks
+- Active projects
+- Upcoming interviews
+- Habit completion
+- Focus time
+
+DASHBOARD ANALYTICS
+
+- Income versus expenses
+- Category spending donut chart
+- Daily expense trend
+- Monthly net savings trend
+- Weekly task completion
+- Project progress
+- Habit completion heatmap
+
+DASHBOARD LISTS
+
+- Recent transactions
+- Upcoming bills
+- Today's tasks
+- Recent notes
+- Upcoming interviews
+- Active projects
+- Financial alerts
+
+QUICK ACTIONS
+
+- Add income
+- Add expense
+- Transfer funds
+- Add task
+- Add note
+- Add project
+- Add job application
+- Start focus session
+
+Dashboard values must update immediately after related records
+are created, edited or deleted.
+
+Do not hardcode dashboard metrics.
+
+Allow date-range filtering.
+
+Allow users to customize dashboard card visibility.
+
+================================================================
+SECTION 09 — POCKETFLOW FINANCIAL ENGINE
+================================================================
+
+Implement a centralized financial calculation engine.
+
+Create strongly typed financial entities.
+
+Use integer minor units for money.
+
+Example:
+
+PHP 100.00 = 10000 centavos
+PHP 150.25 = 15025 centavos
+
+Use safe integer range validation.
+
+Use currency-specific minor unit precision.
+
+Do not use binary floating-point arithmetic for stored money.
+
+TRANSACTION TYPES
+
+- Income
+- Expense
+- Transfer
+
+TRANSACTION STATUS
+
+- Posted
+- Pending
+- Cancelled
+
+Only posted transactions affect actual balances.
+
+TRANSACTION FIELDS
+
+- id
+- type
+- status
+- amountMinor
+- currency
+- accountId
+- destinationAccountId
+- categoryId
+- projectId
+- merchant
+- description
+- paymentMethod
+- transactionDate
+- transactionTime
+- tags
+- notes
+- recurrenceId
+- occurrenceKey
+- createdAt
+- updatedAt
+
+FINANCIAL FORMULAS
+
+Account Balance =
+Opening Balance
++ Posted Income
+- Posted Expenses
++ Posted Incoming Transfers
+- Posted Outgoing Transfers
+
+Total Available Balance =
+Sum of account balances included in available funds
+
+Net Worth of Tracked Accounts =
+Sum of all tracked balances
+
+Monthly Income =
+Posted income within selected financial month
+
+Monthly Expenses =
+Posted expenses within selected financial month
+
+Net Savings =
+Monthly Income - Monthly Expenses
+
+Daily Remaining Budget =
+Daily Budget - Today's Expenses
+
+Monthly Remaining Budget =
+Monthly Budget - Monthly Expenses
+
+Savings Rate =
+Net Savings divided by Monthly Income multiplied by 100
+
+Return N/A when income is zero.
+
+Transfers must never count as income or expenses.
+
+Reject transfers where source and destination are identical.
+
+Do not silently discard negative balances.
+
+Warn the user before creating a transaction that produces
+a negative account balance.
+
+Permit intentional overdrafts after confirmation.
+
+Use configurable financial month boundaries.
+
+Keep transaction business dates independent from UTC timestamp
+conversion errors.
+
+================================================================
+SECTION 10 — TRANSACTION MANAGEMENT
+================================================================
+
+Implement a complete transaction management interface.
+
+FEATURES
+
+- Add transaction
+- Edit transaction
+- View details
+- Delete transaction
+- Duplicate transaction
+- Bulk selection
+- Bulk deletion
+- Search
+- Sort
+- Advanced filtering
+- Date-range filtering
+- Account filtering
+- Category filtering
+- Type filtering
+- Project filtering
+- Export filtered records
+
+DEFAULT EXPENSE CATEGORIES
+
+- Food and Dining
+- Groceries
+- Transportation
+- Fuel
+- Electricity
+- Water
+- Internet
+- Mobile Load
+- Housing
+- Healthcare
+- Education
+- Entertainment
+- Shopping
+- Software Subscriptions
+- Business Expenses
+- Family Support
+- Debt Payments
+- Travel
+- Personal Care
+- Other Expenses
+
+DEFAULT INCOME CATEGORIES
+
+- Salary
+- Freelancing
+- Consulting
+- Business Income
+- Commission
+- Allowance
+- Investment Income
+- Other Income
+
+Allow creation of custom categories.
+
+Allow category colors and icons.
+
+Prevent deletion of referenced categories without a safe
+reassignment or archival process.
+
+Display income in green.
+
+Display expenses in red.
+
+Display transfers in blue.
+
+Provide mobile-friendly transaction cards.
+
+================================================================
+SECTION 11 — SMART NATURAL-LANGUAGE ENTRY
+================================================================
+
+Build a fully functional offline expense recognition engine.
+
+Create an input field named Smart Entry.
+
+Example placeholder:
+
+"Spent 250 on lunch and 150 on transportation."
+
+The local parser must recognize:
+
+- English
+- Common Filipino expense phrases
+- Numbers
+- Currency symbols
+- Peso expressions
+- Thousands separators
+- Decimals
+- Categories
+- Accounts
+- Dates
+- Multiple entries
+- Income and expense keywords
+
+Implement keyword dictionaries for:
+
+Food:
+lunch, dinner, breakfast, pagkain, merienda,
+Jollibee, McDonald's, restaurant
+
+Transportation:
+fare, bus, jeep, jeepney, taxi, Grab,
+pamasahe, tricycle
+
+Electricity:
+electricity, kuryente, electric bill
+
+Water:
+water, tubig
+
+Internet:
+internet, broadband, fiber, wifi
+
+Income:
+salary, sahod, received, earned, income,
+freelance, sweldo
+
+Accounts:
+cash, GCash, Maya, bank, savings
+
+Date keywords:
+today, yesterday, ngayon, kahapon
+
+REQUIRED PARSER EXAMPLES
+
+Input:
+"Spent 250 on lunch and 150 on transportation."
+
+Output:
+Expense | Food and Dining | PHP 250
+Expense | Transportation | PHP 150
+
+Input:
+"Nakareceive ako ng 25000 na sahod."
+
+Output:
+Income | Salary | PHP 25,000
+
+Input:
+"Nagbayad ng 1500 sa kuryente gamit ang GCash."
+
+Output:
+Expense | Electricity | PHP 1,500 | GCash
+
+Input:
+"Bought groceries worth ₱1,250.50 yesterday."
+
+Output:
+Expense | Groceries | PHP 1,250.50 | Yesterday
+
+Provide an editable preview of recognized transactions.
+
+Highlight uncertain fields.
+
+Allow correction before saving.
+
+Require user confirmation.
+
+Save multiple confirmed records atomically.
+
+Never invent a missing transaction amount.
+
+Do not send text to an external AI provider.
+
+Describe this feature accurately as offline Smart Entry.
+
+Create an optional future provider interface without introducing
+a mandatory AI dependency.
+
+================================================================
+SECTION 12 — FINANCIAL ACCOUNT MANAGEMENT
+================================================================
+
+Implement account types:
+
+- Cash
+- Bank
+- Digital Wallet
+- Savings
+- Other
+
+Default accounts:
+
+- Cash
+- Bank Account
+- GCash
+- Maya
+- Savings
+
+ACCOUNT FIELDS
+
+- Account name
+- Account type
+- Opening balance
+- Current calculated balance
+- Currency
+- Color
+- Icon
+- Description
+- Include in available balance
+- Archived status
+- Created timestamp
+
+Implement:
+
+- Create account
+- Edit account
+- Archive account
+- Reactivate account
+- Account history
+- Transfer funds
+- Balance calculation
+- Account-specific reports
+
+Do not delete financial history when archiving accounts.
+
+Display a warning for archived accounts with remaining balances.
+
+Use one base currency per workspace.
+
+Do not silently reinterpret historical currency amounts.
+
+================================================================
+SECTION 13 — BUDGET MANAGEMENT
+================================================================
+
+Implement:
+
+- Daily budget
+- Weekly budget
+- Monthly budget
+- Category budget
+- Custom date-range budget
+
+Each budget contains:
+
+- Name
+- Amount
+- Period
+- Start date
+- End date
+- Category
+- Alert thresholds
+- Active status
+
+Display:
+
+- Allocated amount
+- Amount spent
+- Remaining amount
+- Percentage used
+- Days remaining
+- Suggested daily allowance
+
+Budget thresholds:
+
+0% to below 70%: Green
+70% to below 90%: Yellow
+90% to below 100%: Orange
+100% and above: Red
+
+Use real financial records.
+
+Exclude transfers.
+
+Exclude cancelled and pending expenses from actual spending.
+
+Provide projected budget consumption separately.
+
+Display negative remaining budgets when exceeded.
+
+Prevent accidental double-counting across overlapping budgets.
+
+Generate local notifications for threshold crossings.
+
+================================================================
+SECTION 14 — SAVINGS GOALS
+================================================================
+
+Create a savings management module.
+
+Fields:
+
+- Goal name
+- Target amount
+- Target date
+- Linked savings account
+- Icon
+- Color
+- Description
+- Status
+
+Implement:
+
+- Create goal
+- Edit goal
+- Archive goal
+- Add contribution
+- Withdraw contribution
+- Contribution history
+- Progress calculation
+- Estimated required monthly contribution
+
+Example goals:
+
+- Emergency Fund
+- New Laptop
+- Business Capital
+- Vacation
+- Home Improvement
+
+Support linked transfers and manual balance allocations.
+
+Ensure a linked transfer is counted only once.
+
+Ensure funds allocated across goals do not accidentally
+represent the same available balance multiple times.
+
+Display completion percentage and remaining target.
+
+================================================================
+SECTION 15 — RECURRING BILLS AND TRANSACTIONS
+================================================================
+
+Implement recurring income and expense schedules.
+
+Frequency options:
+
+- Daily
+- Weekly
+- Every two weeks
+- Monthly
+- Quarterly
+- Annually
+
+Fields:
+
+- Name
+- Amount
+- Transaction type
+- Account
+- Category
+- Start date
+- Next due date
+- End date
+- Frequency
+- Reminder days
+- Automatic posting preference
+- Status
+
+Examples:
+
+- Electricity bill
+- Internet subscription
+- Mobile subscription
+- Rent
+- Salary
+- Software subscription
+
+Implement:
+
+- Upcoming bills
+- Overdue bills
+- Mark as paid
+- Skip occurrence
+- Pause schedule
+- Resume schedule
+- Cancel schedule
+- Payment history
+
+Use unique occurrence identifiers.
+
+Prevent duplicate transactions after refresh or multiple tabs.
+
+Handle shorter months consistently.
+
+Allow user-approved automatic posting.
+
+Default to review before posting.
+
+Generate missed occurrences safely when reopening.
+
+Do not require a continuously running server.
+
+================================================================
+SECTION 16 — PERSONAL TASK MANAGEMENT
+================================================================
+
+Build a complete task management module.
+
+TASK FIELDS
+
+- Title
+- Description
+- Priority
+- Status
+- Due date
+- Due time
+- Start date
+- Project
+- Tags
+- Checklist
+- Estimated duration
+- Recurrence
+- Created date
+- Completed date
+
+PRIORITY
+
+- Low
+- Medium
+- High
+- Urgent
+
+STATUS
+
+- To Do
+- In Progress
+- Waiting
+- Completed
+- Cancelled
+
+VIEWS
+
+- List
+- Kanban
+- Today
+- Upcoming
+- Overdue
+- Completed
+
+FUNCTIONALITY
+
+- Create
+- Edit
+- Delete
+- Duplicate
+- Archive
+- Search
+- Filter
+- Sort
+- Drag and drop
+- Complete
+- Reopen
+- Add subtasks
+- Recurring tasks
+- Associate projects
+
+Enable keyboard-accessible alternatives to drag and drop.
+
+Automatically update project completion statistics.
+
+================================================================
+SECTION 17 — PERSONAL NOTES
+================================================================
+
+Build a complete note-taking application.
+
+FEATURES
+
+- Create notes
+- Update notes
+- Autosave
+- Pin notes
+- Favorite notes
+- Archive notes
+- Trash and restore
+- Permanent deletion confirmation
+- Search
+- Tags
+- Categories
+- Color customization
+- Markdown formatting
+- Code blocks
+- Copy content
+- Export TXT
+- Export Markdown
+
+DEFAULT CATEGORIES
+
+- Personal
+- Work
+- Software Development
+- Important Commands
+- Client Meetings
+- Business Ideas
+- Learning
+- General
+
+Provide:
+
+- Grid view
+- List view
+- Distraction-free editor
+- Word count
+- Character count
+- Last modified timestamp
+
+Sanitize rendered Markdown.
+
+Provide reliable autosaving.
+
+Persist unsaved drafts where appropriate.
+
+Prevent accidental loss during navigation.
+
+================================================================
+SECTION 18 — PROJECT MANAGEMENT
+================================================================
+
+Build a personal and freelance project management system.
+
+PROJECT FIELDS
+
+- Project name
+- Description
+- Client name
+- Project category
+- Start date
+- Deadline
+- Status
+- Priority
+- Estimated budget
+- Contract value
+- Actual expenses
+- Repository URL
+- Website URL
+- Notes
+
+PROJECT STATUS
+
+- Planning
+- Development
+- Testing
+- On Hold
+- Completed
+- Cancelled
+
+Implement:
+
+- Project cards
+- Project details
+- Milestones
+- Associated tasks
+- Expense association
+- Deadline tracking
+- Progress bars
+- Project search
+- Project filters
+- Project archiving
+
+Calculate project completion from eligible tasks.
+
+Completed eligible tasks divided by total eligible tasks.
+
+Exclude cancelled tasks.
+
+Handle projects with no tasks safely.
+
+Calculate actual project expenses from linked financial records.
+
+Do not duplicate transaction records.
+
+Allow opening validated external repository links.
+
+================================================================
+SECTION 19 — JOB APPLICATION MANAGEMENT
+================================================================
+
+Implement a complete personal job application tracking system.
+
+APPLICATION FIELDS
+
+- Company
+- Job title
+- Job description
+- Job URL
+- Source
+- Employment type
+- Work arrangement
+- Location
+- Currency
+- Expected salary
+- Application date
+- Recruiter name
+- Recruiter email
+- Interview date
+- Interview time
+- Interview URL
+- Follow-up date
+- Status
+- Notes
+
+APPLICATION SOURCES
+
+- LinkedIn
+- Indeed
+- JobStreet
+- OnlineJobs.ph
+- Company Website
+- Referral
+- Other
+
+WORK ARRANGEMENTS
+
+- Remote
+- Hybrid
+- Onsite
+
+STATUSES
+
+- Saved
+- Applied
+- Screening
+- Assessment
+- Initial Interview
+- Technical Interview
+- Final Interview
+- Offer Received
+- Hired
+- Rejected
+- Withdrawn
+
+Implement:
+
+- Application table
+- Kanban pipeline
+- Interview schedule
+- Follow-up reminders
+- Status history
+- Application notes
+- Search
+- Salary filtering
+- Source filtering
+- Work arrangement filtering
+
+ANALYTICS
+
+- Total submitted applications
+- Active applications
+- Interviews
+- Offers
+- Hired
+- Rejections
+- Interview conversion rate
+- Offer conversion rate
+
+Calculate conversions from historical stage progression.
+
+Do not count saved jobs as submitted applications.
+
+Do not automatically submit applications or send messages.
+
+================================================================
+SECTION 20 — UNIFIED CALENDAR
+================================================================
+
+Implement:
+
+- Month view
+- Week view
+- Day view
+- Agenda view
+- Today navigation
+- Previous and next navigation
+
+Include:
+
+- Tasks
+- Project deadlines
+- Interviews
+- Follow-ups
+- Recurring bills
+- Savings deadlines
+- Personal appointments
+- Habit schedules
+
+Allow personal event creation.
+
+Color-code different event types.
+
+Clicking linked events must open their source record.
+
+Do not duplicate source records in calendar storage.
+
+Respect user-configured timezone.
+
+Include reminders inside the application.
+
+Implement optional browser notifications with permission.
+
+Do not promise guaranteed alerts while the application is
+closed where browser support is unavailable.
+
+================================================================
+SECTION 21 — HABIT TRACKER
+================================================================
+
+Implement daily and scheduled habit management.
+
+DEFAULT SUGGESTIONS
+
+- Exercise
+- Drink Water
+- Read
+- Study
+- Practice Coding
+- Apply for Jobs
+- Track Expenses
+- Sleep on Time
+
+HABIT FIELDS
+
+- Name
+- Icon
+- Color
+- Description
+- Frequency
+- Scheduled weekdays
+- Daily target
+- Unit
+- Start date
+- Active status
+
+Implement:
+
+- Daily completion
+- Quantity-based tracking
+- Undo completion
+- Current streak
+- Longest streak
+- Weekly completion
+- Monthly completion
+- Calendar heatmap
+- Progress history
+
+Calculate streaks according to scheduled days.
+
+Prevent duplicate completion records.
+
+Handle timezone transitions and date changes correctly.
+
+================================================================
+SECTION 22 — FOCUS TIMER
+================================================================
+
+Implement a complete Pomodoro productivity timer.
+
+DEFAULT VALUES
+
+Focus: 25 minutes
+Short Break: 5 minutes
+Long Break: 15 minutes
+Long Break After: 4 sessions
+
+FEATURES
+
+- Start
+- Pause
+- Resume
+- Reset
+- Skip
+- Custom duration
+- Break mode
+- Automatically suggest breaks
+- Associated task
+- Optional completion sound
+- Optional notifications
+- Session history
+- Daily totals
+- Weekly totals
+
+Use timestamp-based elapsed time calculations.
+
+Persist active state across reloads.
+
+Correctly restore timer state after backgrounding.
+
+Prevent duplicate session completion.
+
+Coordinate timer ownership across tabs.
+
+Provide a circular animated countdown.
+
+Respect reduced-motion preferences.
+
+================================================================
+SECTION 23 — ANALYTICS AND LOCAL INTELLIGENCE
+================================================================
+
+Create a centralized analytics engine.
+
+FINANCIAL ANALYTICS
+
+- Daily income
+- Weekly income
+- Monthly income
+- Annual income
+- Spending by category
+- Spending by account
+- Income versus expenses
+- Monthly cash flow
+- Savings trends
+- Largest transactions
+- Average daily expense
+- Budget utilization
+- Recurring obligations
+
+PRODUCTIVITY ANALYTICS
+
+- Completed tasks
+- Overdue tasks
+- Project progress
+- Habit consistency
+- Focus duration
+- Job application trends
+- Interview progression
+
+Create rule-based insights using actual data.
+
+Example insights:
+
+"Your food expenses increased by 15% compared with last month."
+
+"You have used 82% of your monthly budget."
+
+"You completed 12 tasks this week."
+
+"You have three interviews scheduled in the next seven days."
+
+Only display comparisons when valid comparison data exists.
+
+Do not invent percentages.
+
+Do not describe deterministic calculations as generative AI.
+
+Provide date filters and interactive charts.
+
+================================================================
+SECTION 24 — REPORTING AND EXPORT CENTER
+================================================================
+
+Implement the following reports:
+
+01. Daily Expense Report
+02. Weekly Expense Report
+03. Monthly Financial Statement
+04. Annual Financial Summary
+05. Category Expense Report
+06. Account Balance Report
+07. Budget Performance Report
+08. Savings Goal Report
+09. Recurring Bill Report
+10. Project Expense Report
+11. Task Productivity Report
+12. Habit Performance Report
+13. Focus Session Report
+14. Job Application Report
+
+EXPORT FORMATS
+
+- XLSX
+- CSV
+- PDF
+- JSON
+- Print
+
+EXCEL REQUIREMENTS
+
+- Professional worksheet formatting
+- Bold headers
+- Currency formatting
+- Accurate financial totals
+- Filterable columns
+- Appropriate column widths
+- Summary worksheet
+- Detailed worksheet
+- Date formatting
+
+PDF REQUIREMENTS
+
+- DailyOS branding
+- Report title
+- Selected date range
+- Summary section
+- Detailed tables
+- Page numbers
+- Generation timestamp
+- Embedded font with required currency glyphs
+
+CSV REQUIREMENTS
+
+- Proper quoting
+- UTF-8 encoding
+- Spreadsheet-compatible format
+- Formula injection protection
+
+Allow users to export filtered data.
+
+Perform all generation locally.
+
+================================================================
+SECTION 25 — LOCAL DATABASE IMPLEMENTATION
+================================================================
+
+Implement a versioned Dexie IndexedDB database.
+
+DATABASE NAMES
+
+dailyos_personal
+dailyos_demo
+
+DATABASE STORES
+
+01. profiles
+02. settings
+03. accounts
+04. categories
+05. transactions
+06. recurringTransactions
+07. recurringOccurrences
+08. budgets
+09. savingsGoals
+10. savingsContributions
+11. tasks
+12. subtasks
+13. recurringTasks
+14. notes
+15. projects
+16. milestones
+17. jobApplications
+18. applicationHistory
+19. events
+20. habits
+21. habitLogs
+22. focusSessions
+23. activeTimers
+24. notifications
+25. activityLogs
+
+Implement typed entities.
+
+Use stable unique identifiers.
+
+Include appropriate indexes.
+
+Use compound unique indexes where necessary.
+
+Examples:
+
+- Habit ID and business date
+- Recurrence ID and occurrence date
+- Timer session ID
+- Account and transaction date
+- Project and task status
+
+Create database repositories for each domain.
+
+Use atomic database transactions for related writes.
+
+Implement migration logic.
+
+Never reset a database because its application version changes.
+
+Do not silently discard malformed records.
+
+Provide actionable errors for database opening failures.
+
+Handle storage quota failures gracefully.
+
+================================================================
+SECTION 26 — BACKUP AND RESTORATION ENGINE
+================================================================
+
+Implement a complete data backup system.
+
+BACKUP FORMAT
+
+{
+  "application": "DailyOS",
+  "version": "2.0.0",
+  "schemaVersion": 1,
+  "workspace": "personal",
+  "exportedAt": "ISO timestamp",
+  "recordCounts": {},
+  "data": {}
+}
+
+EXPORT PROCESS
+
+1. Read a consistent database snapshot.
+2. Validate all records.
+3. Include schema version.
+4. Include record counts.
+5. Generate JSON backup.
+6. Download the backup.
+7. Record the export request timestamp.
+
+RESTORE PROCESS
+
+1. Select backup file.
+2. Validate file size and format.
+3. Parse JSON safely.
+4. Validate application identity.
+5. Validate schema compatibility.
+6. Validate all records.
+7. Validate foreign key references.
+8. Display restoration preview.
+9. Explain existing record replacement.
+10. Offer an existing data backup.
+11. Require confirmation.
+12. Restore atomically.
+13. Verify restored record counts.
+14. Refresh the application safely.
+
+If restoration fails, preserve previous data.
+
+Require additional confirmation for cross-workspace imports.
+
+Do not automatically merge demo records into personal records.
+
+Provide backup reminders after seven days.
+
+Explain that browser-based storage is device-specific.
+
+================================================================
+SECTION 27 — SETTINGS AND CUSTOMIZATION
+================================================================
+
+Implement settings for:
+
+PROFILE
+
+- Display name
+- Profile initials
+- Optional local avatar
+
+APPEARANCE
+
+- Light mode
+- Dark mode
+- System mode
+- Accent color
+- Compact mode
+- Sidebar preferences
+- Dashboard customization
+
+REGIONAL
+
+- Currency
+- Locale
+- Time format
+- Time zone
+- Week starting day
+- Financial month starting day
+
+FINANCE
+
+- Default account
+- Default expense category
+- Daily budget
+- Monthly budget
+- Manage accounts
+- Manage categories
+
+PRODUCTIVITY
+
+- Task priorities
+- Focus durations
+- Default task view
+
+NOTIFICATIONS
+
+- Tasks
+- Bills
+- Budgets
+- Interviews
+- Habits
+- Focus sessions
+
+DATA MANAGEMENT
+
+- Storage estimate
+- Request persistent browser storage where supported
+- Export backup
+- Restore backup
+- Reset demo workspace
+- Reset personal workspace
+
+ABOUT
+
+- Application version
+- Developer
+- Privacy information
+- Offline status
+- Update availability
+
+Persist all preferences locally.
+
+Require explicit typed confirmation before resetting personal
+records.
+
+================================================================
+SECTION 28 — GLOBAL SEARCH AND COMMAND PALETTE
+================================================================
+
+Implement global search.
+
+KEYBOARD SHORTCUT
+
+Ctrl + K
+Cmd + K
+
+Search across:
+
+- Transactions
+- Accounts
+- Tasks
+- Notes
+- Projects
+- Applications
+- Calendar events
+- Savings goals
+
+Implement grouped search results.
+
+Support keyboard navigation.
+
+Support quick commands:
+
+- Add expense
+- Add income
+- Transfer funds
+- Create task
+- Create note
+- Create project
+- Add application
+- Start timer
+- Open reports
+- Open settings
+- Export backup
+
+Provide a searchable command palette.
+
+================================================================
+SECTION 29 — NOTIFICATION CENTER
+================================================================
+
+Implement a local notification center.
+
+Support:
+
+- Overdue tasks
+- Upcoming deadlines
+- Budget threshold alerts
+- Upcoming bills
+- Overdue bills
+- Interview reminders
+- Savings goal deadlines
+- Backup reminders
+- Application updates
+
+Implement:
+
+- Read status
+- Unread count
+- Mark as read
+- Mark all as read
+- Dismiss
+- Open related record
+
+Prevent duplicate notifications.
+
+Generate relevant notifications on startup and while the
+application is running.
+
+Use browser notifications only after permission is granted.
+
+================================================================
+SECTION 30 — DEMONSTRATION WORKSPACE
+================================================================
+
+Generate a separate optional demonstration workspace.
+
+Create realistic synthetic records.
+
+Include at least:
+
+- 90 days of financial activity
+- 5 financial accounts
+- 150 financial transactions
+- 10 recurring bills
+- 6 active budgets
+- 4 savings goals
+- 30 personal tasks
+- 15 notes
+- 6 projects
+- 15 job applications
+- 8 habits
+- 30 focus sessions
+- 12 upcoming calendar events
+
+Use dates relative to the current day.
+
+Generate internally consistent amounts.
+
+Populate charts from actual demo transactions.
+
+Create example projects:
+
+- AI Customer Support Platform
+- Invoice Intelligence System
+- Personal Portfolio
+- Weather Routing Dashboard
+- Client Management Portal
+- DailyOS Development
+
+Display a visible DEMO MODE indicator.
+
+Allow resetting only demo records.
+
+Allow switching to the personal workspace without data loss.
+
+Do not populate personal accounts with sample records.
+
+================================================================
+SECTION 31 — OFFLINE-FIRST PWA IMPLEMENTATION
+================================================================
+
+Implement complete PWA infrastructure.
+
+Include:
+
+- Web App Manifest
+- Application name
+- Short name
+- Theme color
+- Background color
+- Standalone display
+- Correct scope
+- Correct start URL
+- 192x192 PNG icon
+- 512x512 PNG icon
+- Maskable icon
+- Apple touch icon
+- Favicon
+
+Implement service-worker registration.
+
+Precache essential application assets.
+
+Support offline loading after successful installation.
+
+Provide:
+
+- Online indicator
+- Offline indicator
+- Install application action where available
+- Update available notification
+- Controlled update process
+
+Bundle required fonts locally.
+
+Bundle required icons locally.
+
+Avoid runtime CDN dependencies.
+
+Ensure offline operation supports:
+
+- Income and expense entry
+- Account management
+- Tasks
+- Notes
+- Projects
+- Calendar
+- Habits
+- Focus timer
+- Reports
+- Backup
+- Restore
+
+Verify the production build using a compatible secure origin
+or localhost when available.
+
+Do not claim offline verification based only on development
+preview behavior.
+
+================================================================
+SECTION 32 — PRIVACY AND DATA PROTECTION
+================================================================
+
+Implement privacy-first behavior.
+
+- Keep personal data on the device.
+- Do not transmit records externally.
+- Do not add analytics trackers.
+- Do not embed API keys.
+- Validate inputs.
+- Sanitize rendered content.
+- Reject unsafe URL protocols.
+- Protect exported spreadsheet text.
+- Validate imported records.
+- Avoid sensitive console logging.
+- Confirm destructive actions.
+- Protect against unintended data replacement.
+
+Provide a financial amount visibility toggle.
+
+Do not claim local encryption without implementing and
+verifying actual encryption.
+
+Clearly communicate local storage limitations.
+
+Do not misrepresent a cosmetic privacy toggle as authentication.
+
+================================================================
+SECTION 33 — RESPONSIVE DESIGN AND ACCESSIBILITY
+================================================================
+
+Verify layout behavior at:
+
+- 320px
+- 375px
+- 390px
+- 430px
+- 768px
+- 1024px
+- 1366px
+- 1440px
+- 1920px
+
+DESKTOP
+
+- Collapsible sidebar
+- Responsive grid
+- Full data tables
+- Multi-column dashboards
+
+TABLET
+
+- Collapsible navigation
+- Adaptive charts
+- Responsive form layouts
+
+MOBILE
+
+- Bottom navigation
+- Floating quick-add action
+- Touch-friendly buttons
+- Mobile transaction cards
+- Full-screen forms where needed
+- Scroll-safe dialogs
+- Responsive charts
+
+ACCESSIBILITY
+
+- Keyboard navigation
+- Semantic HTML
+- Form labels
+- Focus management
+- Screen reader descriptions
+- Accessible dialogs
+- Color contrast
+- Reduced-motion preference
+- Text alternatives for chart information
+
+Prevent unintended horizontal scrolling.
+
+Ensure important information remains readable on small screens.
+
+================================================================
+SECTION 34 — PERFORMANCE REQUIREMENTS
+================================================================
+
+Implement appropriate performance optimizations.
+
+- Route-based lazy loading
+- Lazy loading of large export libraries
+- Indexed database queries
+- Memoized expensive calculations
+- Debounced searching
+- Pagination for large datasets
+- Virtualized lists where appropriate
+- Efficient chart updates
+- Avoid unnecessary component rerenders
+- Cleanup subscriptions and timers
+
+Test with large synthetic datasets when practical.
+
+Avoid loading all historical records unnecessarily.
+
+Do not sacrifice financial accuracy for performance.
+
+================================================================
+SECTION 35 — AUTOMATED TESTING
+================================================================
+
+Implement executable automated tests.
+
+FINANCIAL TESTS
+
+- Opening balances
+- Income creation
+- Expense creation
+- Transfer correctness
+- Transaction editing
+- Transaction deletion
+- Pending transaction exclusion
+- Cancelled transaction exclusion
+- Centavo precision
+- Zero income behavior
+- Negative balance handling
+- Daily budget
+- Monthly budget
+- Category budgets
+- Date boundaries
+- Recurring occurrence uniqueness
+- Savings contributions
+
+DATABASE TESTS
+
+- Database initialization
+- CRUD operations
+- Foreign reference validation
+- Schema migration
+- Personal and demo isolation
+- Atomic restoration
+- Invalid backup rejection
+- Duplicate suppression
+
+SMART ENTRY TESTS
+
+- English expenses
+- Filipino expenses
+- Income recognition
+- Multiple expenses
+- Decimal amounts
+- Thousands separators
+- Date recognition
+- Uncertain input
+- Confirmation requirement
+
+PRODUCTIVITY TESTS
+
+- Task completion
+- Task reopening
+- Project progress
+- Habit streaks
+- Interview calendar integration
+- Focus session recovery
+- Recurring tasks
+
+INTERFACE TESTS
+
+- Navigation
+- Forms
+- Validation
+- Search
+- Filtering
+- Theme persistence
+- Confirmation dialogs
+- Empty states
+
+END-TO-END TESTS
+
+- First-time onboarding
+- Create financial records
+- Modify financial records
+- Create projects and tasks
+- Generate reports
+- Export backups
+- Restore backups
+- Reload persistence
+- Mobile navigation
+- Offline reload where supported
+
+Do not create tests that always pass.
+
+Do not remove failing tests to obtain a green result.
+
+Fix confirmed application defects.
+
+================================================================
+SECTION 36 — FINANCIAL ACCEPTANCE SCENARIO
+================================================================
+
+Execute the following acceptance scenario using an isolated
+test workspace.
+
+INITIAL STATE
+
+Cash: PHP 0
+Savings: PHP 0
+Daily Budget: PHP 1,000
+Monthly Budget: PHP 20,000
+
+ACTION 1
+
+Add salary income PHP 50,000 to Cash.
+
+ACTION 2
+
+Add lunch expense PHP 250.
+
+ACTION 3
+
+Add transportation expense PHP 150.
+
+ACTION 4
+
+Add coffee expense PHP 50.
+
+EXPECTED RESULT
+
+Income: PHP 50,000
+Expenses: PHP 450
+Cash Balance: PHP 49,550
+Available Balance: PHP 49,550
+Daily Remaining Budget: PHP 550
+Monthly Remaining Budget: PHP 19,550
+
+ACTION 5
+
+Transfer PHP 5,000 from Cash to Savings.
+
+Both accounts are included in available funds.
+
+EXPECTED RESULT
+
+Cash Balance: PHP 44,550
+Savings Balance: PHP 5,000
+Available Balance: PHP 49,550
+Income: PHP 50,000
+Expenses: PHP 450
+
+ACTION 6
+
+Edit coffee expense from PHP 50 to PHP 100.
+
+EXPECTED RESULT
+
+Total Expenses: PHP 500
+Available Balance: PHP 49,500
+Daily Remaining Budget: PHP 500
+
+ACTION 7
+
+Delete the coffee expense.
+
+EXPECTED RESULT
+
+Total Expenses: PHP 400
+Available Balance: PHP 49,600
+Daily Remaining Budget: PHP 600
+
+Implement automated regression tests for this scenario.
+
+================================================================
+SECTION 37 — PRODUCTIVITY ACCEPTANCE SCENARIO
+================================================================
+
+Create a project.
+
+Add five tasks.
+
+Complete two tasks.
+
+Expected progress: 40%.
+
+Complete another task.
+
+Expected progress: 60%.
+
+Reopen one task.
+
+Expected progress: 40%.
+
+Create a personal note.
+
+Reload the application.
+
+Verify the note remains.
+
+Create a job application.
+
+Schedule an interview.
+
+Verify the interview appears on the correct calendar date.
+
+Complete a habit.
+
+Verify the streak updates.
+
+Complete a focus session.
+
+Verify the session appears in productivity analytics.
+
+Export a complete database backup.
+
+Restore it into an isolated compatible test workspace.
+
+Verify all relevant records and relationships.
+
+================================================================
+SECTION 38 — BUILD AND DEVELOPMENT COMMANDS
+================================================================
+
+Create functional npm scripts for:
+
+npm run dev
+
+npm run build
+
+npm run preview
+
+npm run typecheck
+
+npm run lint
+
+npm run test
+
+npm run test:watch
+
+npm run test:coverage
+
+npm run test:e2e
+
+npm run verify
+
+The verify command must execute available essential checks:
+
+- TypeScript validation
+- Lint
+- Unit tests
+- Production build
+
+Execute available commands inside the environment.
+
+When shell execution is unavailable, implement the scripts
+and accurately identify unexecuted checks.
+
+Do not claim that commands were executed when they were not.
+
+================================================================
+SECTION 39 — GITHUB AND DEPLOYMENT CONFIGURATION
+================================================================
+
+Prepare the complete application for GitHub.
+
+TARGET REPOSITORY
+
+OphireumTechnology/dailyos
+
+TARGET STATIC HOSTING PATH
+
+/dailyos/
+
+TARGET PUBLIC URL
+
+https://ophireumtechnology.github.io/dailyos/
+
+Create:
+
+.github/workflows/ci.yml
+
+The CI workflow must:
+
+1. Trigger on pushes and pull requests.
+2. Check out the source.
+3. Configure a compatible Node.js LTS release.
+4. Install locked dependencies using npm ci.
+5. Run TypeScript.
+6. Run lint.
+7. Run automated tests.
+8. Run production build.
+9. Preserve relevant test reports.
+
+Create:
+
+.github/workflows/deploy.yml
+
+The deployment workflow must:
+
+1. Support authorized main branch deployment.
+2. Support manual dispatch.
+3. Validate the application.
+4. Build with the correct base path.
+5. Upload static deployment artifacts.
+6. Use the official GitHub Pages deployment mechanism.
+
+Configure:
+
+- Correct Vite base path
+- Compatible hash routing
+- Correct manifest path
+- Correct service-worker scope
+- Correct icon paths
+- Correct static asset references
+
+Keep local development compatible with root-path hosting.
+
+Do not expose confidential information.
+
+Prepare deployment files without performing unauthorized
+external publishing.
+
+================================================================
+SECTION 40 — TECHNICAL DOCUMENTATION
+================================================================
+
+Generate comprehensive documentation.
+
+README.md
+
+Include:
+
+- Application introduction
+- Features
+- Screenshots only when actually generated
+- Technology stack
+- Installation
+- Local development
+- Test commands
+- Production build
+- Offline installation
+- Deployment
+- Backup and restoration
+- Privacy information
+- Known limitations
+
+docs/ARCHITECTURE.md
+
+Include:
+
+- Component structure
+- Application architecture
+- Data flow
+- Module relationships
+- Service responsibilities
+
+docs/DATABASE.md
+
+Include:
+
+- Database stores
+- Entity descriptions
+- Relationships
+- Indexes
+- Money representation
+- Migration strategy
+
+docs/USER_GUIDE.md
+
+Explain all application modules in understandable language.
+
+docs/DEPLOYMENT.md
+
+Explain local and GitHub Pages deployment.
+
+docs/TESTING.md
+
+Explain test commands and acceptance scenarios.
+
+docs/IMPLEMENTATION_STATUS.md
+
+Maintain module-by-module completion status.
+
+docs/RELEASE_REPORT.md
+
+Include actual verification results and remaining limitations.
+
+================================================================
+SECTION 41 — MANDATORY BUILD SEQUENCE
+================================================================
+
+Execute development using the following sequence.
+
+PHASE 01 — Project Initialization
+
+- Inspect existing workspace.
+- Configure dependencies.
+- Establish TypeScript.
+- Configure Vite.
+- Configure styling.
+- Create application shell.
+
+PHASE 02 — Core Architecture
+
+- Routing.
+- Navigation.
+- Theme system.
+- Shared components.
+- Error boundaries.
+
+PHASE 03 — Database
+
+- Typed entities.
+- IndexedDB.
+- Repository services.
+- Migrations.
+- Workspace isolation.
+
+PHASE 04 — Onboarding
+
+- Personal setup.
+- Financial setup.
+- Preferences.
+- Demo workspace.
+
+PHASE 05 — Financial Engine
+
+- Accounts.
+- Categories.
+- Money calculations.
+- Transactions.
+- Transfers.
+
+PHASE 06 — Financial Automation
+
+- Budgets.
+- Savings goals.
+- Recurring bills.
+- Smart Entry.
+
+PHASE 07 — Productivity
+
+- Tasks.
+- Notes.
+- Projects.
+- Applications.
+- Calendar.
+
+PHASE 08 — Personal Development
+
+- Habits.
+- Focus timer.
+- Notifications.
+
+PHASE 09 — Dashboard
+
+- Live metrics.
+- Charts.
+- Quick actions.
+- Insights.
+
+PHASE 10 — Reporting
+
+- Analytics.
+- Excel.
+- CSV.
+- PDF.
+- JSON.
+
+PHASE 11 — Data Protection
+
+- Backup.
+- Restore.
+- Validation.
+- Storage management.
+
+PHASE 12 — Offline Application
+
+- Manifest.
+- Icons.
+- Service worker.
+- Offline verification.
+
+PHASE 13 — User Experience
+
+- Responsive design.
+- Mobile navigation.
+- Accessibility.
+- Theme refinement.
+
+PHASE 14 — Quality Assurance
+
+- Unit testing.
+- Integration testing.
+- Browser testing.
+- Financial verification.
+- Defect repair.
+
+PHASE 15 — Deployment Preparation
+
+- Production build.
+- GitHub Actions.
+- Hosting configuration.
+- Documentation.
+
+PHASE 16 — Final System Audit
+
+- Inspect every implemented feature.
+- Locate missing requirements.
+- Fix confirmed defects.
+- Complete remaining functionality.
+- Re-run validation.
+- Generate release evidence.
+
+Do not interpret completion of an individual phase as
+completion of the entire application.
+
+================================================================
+SECTION 42 — AUTOMATIC GAP DETECTION AND REPAIR
+================================================================
+
+After initial implementation, inspect the entire codebase.
+
+Search for:
+
+- TODO
+- FIXME
+- Placeholder components
+- Hardcoded dashboard values
+- Empty click handlers
+- Unimplemented functions
+- Missing routes
+- Broken imports
+- TypeScript errors
+- Missing database operations
+- Incorrect financial formulas
+- Duplicate transaction logic
+- Missing form validation
+- Broken exports
+- Broken backup restoration
+- Data persistence errors
+- Layout overflow
+- Nonfunctional settings
+- Incomplete mobile navigation
+- Console errors
+
+For every confirmed defect:
+
+1. Identify the root cause.
+2. Implement an actual repair.
+3. Preserve existing correct behavior.
+4. Add a regression test where appropriate.
+5. Execute available verification.
+6. Record the result.
+
+Do not generate an audit report as a replacement for
+implementing repairs.
+
+Do not hide failures.
+
+Do not suppress TypeScript errors merely to complete a build.
+
+Do not disable test suites.
+
+Do not remove required features to simplify deployment.
+
+================================================================
+SECTION 43 — COMPLETION AND VERIFICATION MATRIX
+================================================================
+
+Before reporting successful completion, produce the following
+verification matrix.
+
+MODULE                         STATUS         EVIDENCE
+
+01 Executive Overview
+02 My Tasks
+03 My Notes
+04 My Projects
+05 Calendar
+06 PocketFlow
+07 Transactions
+08 Financial Accounts
+09 Budget Management
+10 Savings Goals
+11 Recurring Bills
+12 Job Applications
+13 Habit Tracker
+14 Focus Timer
+15 Analytics
+16 Reports and Export
+17 Backup and Restore
+18 Settings
+19 Database Persistence
+20 Smart Entry
+21 Offline Operation
+22 PWA Installation
+23 Responsive Design
+24 Accessibility
+25 Automated Tests
+26 Production Build
+27 Deployment Configuration
+28 Documentation
+
+Use only the following statuses:
+
+VERIFIED
+IMPLEMENTED BUT UNVERIFIED
+PARTIALLY IMPLEMENTED
+BLOCKED
+NOT IMPLEMENTED
+
+Provide actual evidence.
+
+For executed tests, include the real number of:
+
+- Passed tests
+- Failed tests
+- Skipped tests
+
+For production builds, include actual command results.
+
+Do not invent test results.
+
+Do not claim installation verification unless tested.
+
+Do not claim deployment unless deployment occurred.
+
+Do not present a completion percentage without a defined,
+measurable checklist.
+
+================================================================
+SECTION 44 — DEVELOPMENT CONTINUITY
+================================================================
+
+If execution or generation limits interrupt development:
+
+1. Save all completed source files.
+2. Preserve existing functionality.
+3. Update docs/IMPLEMENTATION_STATUS.md.
+4. Record the last completed phase.
+5. Record the current incomplete phase.
+6. List remaining files and features.
+7. Record unresolved errors.
+8. Record available test results.
+9. Identify the exact next implementation action.
+
+When instructed to continue, inspect the saved project state
+and resume from the first incomplete requirement.
+
+Never automatically restart from an empty application.
+
+Never replace the existing application with a smaller mockup.
+
+================================================================
+SECTION 45 — FINAL EXECUTION AUTHORIZATION
+================================================================
+
+BEGIN FULL APPLICATION IMPLEMENTATION NOW.
+
+You are authorized to create and modify the necessary project
+source files within the current development workspace.
+
+Generate the complete working DailyOS 2.0 application.
+
+Implement all 18 functional modules.
+
+Implement the complete financial engine.
+
+Implement all 25 database stores.
+
+Implement all required local database relationships.
+
+Implement onboarding and demonstration workspaces.
+
+Implement all forms, buttons, interactions and navigation.
+
+Implement complete CRUD functionality.
+
+Implement the Smart Entry recognition engine.
+
+Implement reporting and analytics.
+
+Implement backup and restoration.
+
+Implement offline operation.
+
+Implement responsive desktop and mobile interfaces.
+
+Implement application installation support.
+
+Implement automated tests.
+
+Implement production build configuration.
+
+Implement deployment preparation.
+
+Inspect the generated application.
+
+Repair confirmed defects.
+
+Continue implementation through all available development
+phases.
+
+Your primary deliverable is the actual working application
+source code inside the development workspace.
+
+Do not respond with a proposal.
+
+Do not respond with a tutorial.
+
+Do not respond with a list of suggestions.
+
+Do not respond with pseudocode.
+
+Start generating and implementing the application immediately.
+
+################################################################
+#                                                              #
+#             END OF DAILYOS 2.0 MASTER COMMAND                 #
+#                                                              #
+################################################################

@@ -1,0 +1,6 @@
+{
+  "name": "DailyOS",
+  "description": "Personal productivity and financial intelligence offline-first Progressive Web App by Y & B Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

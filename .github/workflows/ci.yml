@@ -1,0 +1,45 @@
+name: DailyOS CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Typecheck, Lint, Test & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Run automated test suite
+        run: npm run test
+
+      - name: Build production bundle (GitHub Pages base path)
+        env:
+          VITE_BASE_PATH: /dailyos/
+        run: npm run build
+
+      - name: Upload dist build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dailyos-dist
+          path: dist
+          retention-days: 7

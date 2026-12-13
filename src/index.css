@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --dailyos-accent: #2563EB;
+  --dailyos-accent-hover: #1D4ED8;
+  --dailyos-accent-soft: rgba(37, 99, 235, 0.1);
+  --dailyos-bg: #F8FAFC;
+  --dailyos-surface: #FFFFFF;
+  --dailyos-surface-subtle: #F1F5F9;
+  --dailyos-border: #E2E8F0;
+  --dailyos-text: #0F172A;
+  --dailyos-text-muted: #64748B;
+  --dailyos-chart-grid: rgba(148, 163, 184, 0.22);
+  --dailyos-chart-tick: #64748B;
+}
+
+.dark {
+  --dailyos-bg: #070B14;
+  --dailyos-surface: #0E1525;
+  --dailyos-surface-subtle: #151F33;
+  --dailyos-elevated: #1B263B;
+  --dailyos-border: #1E293B;
+  --dailyos-text: #F8FAFC;
+  --dailyos-text-muted: #94A3B8;
+  --dailyos-chart-grid: rgba(148, 163, 184, 0.12);
+  --dailyos-chart-tick: #94A3B8;
+  color-scheme: dark;
+}
+
+[data-accent="blue"] {
+  --dailyos-accent: #2563EB;
+  --dailyos-accent-hover: #1D4ED8;
+  --dailyos-accent-soft: rgba(37, 99, 235, 0.11);
+}
+[data-accent="indigo"] {
+  --dailyos-accent: #4F46E5;
+  --dailyos-accent-hover: #4338CA;
+  --dailyos-accent-soft: rgba(79, 70, 229, 0.11);
+}
+[data-accent="violet"] {
+  --dailyos-accent: #7C3AED;
+  --dailyos-accent-hover: #6D28D9;
+  --dailyos-accent-soft: rgba(124, 58, 237, 0.11);
+}
+[data-accent="emerald"] {
+  --dailyos-accent: #059669;
+  --dailyos-accent-hover: #047857;
+  --dailyos-accent-soft: rgba(5, 150, 105, 0.11);
+}
+[data-accent="cyan"] {
+  --dailyos-accent: #0891B2;
+  --dailyos-accent-hover: #0E7490;
+  --dailyos-accent-soft: rgba(8, 145, 178, 0.11);
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--dailyos-bg);
+  color: var(--dailyos-text);
+}
+
+.dark body {
+  letter-spacing: 0.005em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle dot pattern strictly for contextual empty states */
+.dailyos-empty-surface {
+  background-image: radial-gradient(rgba(100, 116, 139, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.dark .dailyos-empty-surface {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Print optimization for reports */
+@media print {
+  aside,
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Compact density mode */
+.compact-mode {
+  font-size: 14px;
+}
